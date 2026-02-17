@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "fast-serve-wp-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/fastServeWp/FastServeWpWebPart.js",
+          "manifest": "./src/webparts/fastServeWp/FastServeWpWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "FastServeWpWebPartStrings": "lib/webparts/fastServeWp/loc/{locale}.js"
+  }
+}
