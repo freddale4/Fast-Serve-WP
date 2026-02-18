@@ -10,6 +10,7 @@
     "build": "gulp bundle",
     "clean": "gulp clean",
     "test": "gulp test",
+    "serve": "fast-serve",
     "start": "gulp clean && gulp build && gulp serve"
   },
   "dependencies": {
@@ -34,6 +35,6 @@
     "@types/webpack-env": "1.18.5",
     "ajv": "^6.12.5",
     "gulp": "~4.0.2",
-    "spfx-fast-serve": "^4.0.2"
+    "spfx-fast-serve-helpers": "1.19.1"
   }
 }
